@@ -4112,5 +4112,16 @@
             "titleSlug": "correct-a-binary-tree",
             "isPaidOnly": true
         }
+    },
+    "2026-11-29": {
+        "date": "2026-11-29",
+        "userStatus": "NotStart",
+        "link": "/problems/find-distance-in-a-binary-tree/",
+        "question": {
+            "questionFrontendId": "1740",
+            "title": "Find Distance in a Binary Tree",
+            "titleSlug": "find-distance-in-a-binary-tree",
+            "isPaidOnly": true
+        }
     }
 }
