@@ -291,6 +291,16 @@
                         "title": "Process Restricted Friend Requests",
                         "titleSlug": "process-restricted-friend-requests"
                     }
+                },
+                {
+                    "date": "2026-11-30",
+                    "userStatus": "NotStart",
+                    "link": "/problems/apply-discount-every-n-orders/",
+                    "question": {
+                        "questionFrontendId": "1357",
+                        "title": "Apply Discount Every n Orders",
+                        "titleSlug": "apply-discount-every-n-orders"
+                    }
                 }
             ],
             "weeklyChallenges": [
