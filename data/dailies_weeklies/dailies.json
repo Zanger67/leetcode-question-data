@@ -24188,5 +24188,15 @@
             "title": "Apply Discount Every n Orders",
             "titleSlug": "apply-discount-every-n-orders"
         }
+    },
+    "2026-12-01": {
+        "date": "2026-12-01",
+        "userStatus": "NotStart",
+        "link": "/problems/ugly-number-iii/",
+        "question": {
+            "questionFrontendId": "1201",
+            "title": "Ugly Number III",
+            "titleSlug": "ugly-number-iii"
+        }
     }
 }
