@@ -11,6 +11,16 @@
                         "title": "Ugly Number III",
                         "titleSlug": "ugly-number-iii"
                     }
+                },
+                {
+                    "date": "2026-12-02",
+                    "userStatus": "NotStart",
+                    "link": "/problems/smallest-string-with-swaps/",
+                    "question": {
+                        "questionFrontendId": "1202",
+                        "title": "Smallest String With Swaps",
+                        "titleSlug": "smallest-string-with-swaps"
+                    }
                 }
             ],
             "weeklyChallenges": [
