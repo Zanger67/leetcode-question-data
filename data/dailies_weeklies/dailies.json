@@ -24208,5 +24208,25 @@
             "title": "Smallest String With Swaps",
             "titleSlug": "smallest-string-with-swaps"
         }
+    },
+    "2026-12-03": {
+        "date": "2026-12-03",
+        "userStatus": "NotStart",
+        "link": "/problems/sort-items-by-groups-respecting-dependencies/",
+        "question": {
+            "questionFrontendId": "1203",
+            "title": "Sort Items by Groups Respecting Dependencies",
+            "titleSlug": "sort-items-by-groups-respecting-dependencies"
+        }
+    },
+    "2026-12-04": {
+        "date": "2026-12-04",
+        "userStatus": "NotStart",
+        "link": "/problems/first-matching-character-from-both-ends/",
+        "question": {
+            "questionFrontendId": "3884",
+            "title": "First Matching Character From Both Ends",
+            "titleSlug": "first-matching-character-from-both-ends"
+        }
     }
 }
