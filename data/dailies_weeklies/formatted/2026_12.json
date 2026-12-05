@@ -41,6 +41,16 @@
                         "title": "First Matching Character From Both Ends",
                         "titleSlug": "first-matching-character-from-both-ends"
                     }
+                },
+                {
+                    "date": "2026-12-05",
+                    "userStatus": "NotStart",
+                    "link": "/problems/resulting-string-after-adjacent-removals/",
+                    "question": {
+                        "questionFrontendId": "3561",
+                        "title": "Resulting String After Adjacent Removals",
+                        "titleSlug": "resulting-string-after-adjacent-removals"
+                    }
                 }
             ],
             "weeklyChallenges": [
