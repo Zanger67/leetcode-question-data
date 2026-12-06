@@ -4123,5 +4123,16 @@
             "titleSlug": "find-distance-in-a-binary-tree",
             "isPaidOnly": true
         }
+    },
+    "2026-12-06": {
+        "date": "2026-12-06",
+        "userStatus": "NotStart",
+        "link": "/problems/construct-binary-tree-from-string/",
+        "question": {
+            "questionFrontendId": "536",
+            "title": "Construct Binary Tree from String",
+            "titleSlug": "construct-binary-tree-from-string",
+            "isPaidOnly": true
+        }
     }
 }

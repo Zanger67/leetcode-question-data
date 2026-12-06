@@ -51,6 +51,16 @@
                         "title": "Resulting String After Adjacent Removals",
                         "titleSlug": "resulting-string-after-adjacent-removals"
                     }
+                },
+                {
+                    "date": "2026-12-06",
+                    "userStatus": "NotStart",
+                    "link": "/problems/valid-arrangement-of-pairs/",
+                    "question": {
+                        "questionFrontendId": "2097",
+                        "title": "Valid Arrangement of Pairs",
+                        "titleSlug": "valid-arrangement-of-pairs"
+                    }
                 }
             ],
             "weeklyChallenges": [
@@ -62,6 +72,17 @@
                         "questionFrontendId": "1740",
                         "title": "Find Distance in a Binary Tree",
                         "titleSlug": "find-distance-in-a-binary-tree",
+                        "isPaidOnly": true
+                    }
+                },
+                {
+                    "date": "2026-12-06",
+                    "userStatus": "NotStart",
+                    "link": "/problems/construct-binary-tree-from-string/",
+                    "question": {
+                        "questionFrontendId": "536",
+                        "title": "Construct Binary Tree from String",
+                        "titleSlug": "construct-binary-tree-from-string",
                         "isPaidOnly": true
                     }
                 }
