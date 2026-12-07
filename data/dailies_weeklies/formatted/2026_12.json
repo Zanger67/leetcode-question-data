@@ -61,6 +61,16 @@
                         "title": "Valid Arrangement of Pairs",
                         "titleSlug": "valid-arrangement-of-pairs"
                     }
+                },
+                {
+                    "date": "2026-12-07",
+                    "userStatus": "NotStart",
+                    "link": "/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+                    "question": {
+                        "questionFrontendId": "2086",
+                        "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+                        "titleSlug": "minimum-number-of-food-buckets-to-feed-the-hamsters"
+                    }
                 }
             ],
             "weeklyChallenges": [
