@@ -24268,5 +24268,15 @@
             "title": "Minimum Average Difference",
             "titleSlug": "minimum-average-difference"
         }
+    },
+    "2026-12-09": {
+        "date": "2026-12-09",
+        "userStatus": "NotStart",
+        "link": "/problems/match-substring-after-replacement/",
+        "question": {
+            "questionFrontendId": "2301",
+            "title": "Match Substring After Replacement",
+            "titleSlug": "match-substring-after-replacement"
+        }
     }
 }
