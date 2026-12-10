@@ -91,6 +91,16 @@
                         "title": "Match Substring After Replacement",
                         "titleSlug": "match-substring-after-replacement"
                     }
+                },
+                {
+                    "date": "2026-12-10",
+                    "userStatus": "NotStart",
+                    "link": "/problems/replace-elements-in-an-array/",
+                    "question": {
+                        "questionFrontendId": "2295",
+                        "title": "Replace Elements in an Array",
+                        "titleSlug": "replace-elements-in-an-array"
+                    }
                 }
             ],
             "weeklyChallenges": [
