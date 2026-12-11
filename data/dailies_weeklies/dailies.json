@@ -24288,5 +24288,15 @@
             "title": "Replace Elements in an Array",
             "titleSlug": "replace-elements-in-an-array"
         }
+    },
+    "2026-12-11": {
+        "date": "2026-12-11",
+        "userStatus": "NotStart",
+        "link": "/problems/subsequence-after-one-replacement/",
+        "question": {
+            "questionFrontendId": "3983",
+            "title": "Subsequence After One Replacement",
+            "titleSlug": "subsequence-after-one-replacement"
+        }
     }
 }

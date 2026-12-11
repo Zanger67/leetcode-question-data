@@ -101,6 +101,16 @@
                         "title": "Replace Elements in an Array",
                         "titleSlug": "replace-elements-in-an-array"
                     }
+                },
+                {
+                    "date": "2026-12-11",
+                    "userStatus": "NotStart",
+                    "link": "/problems/subsequence-after-one-replacement/",
+                    "question": {
+                        "questionFrontendId": "3983",
+                        "title": "Subsequence After One Replacement",
+                        "titleSlug": "subsequence-after-one-replacement"
+                    }
                 }
             ],
             "weeklyChallenges": [
