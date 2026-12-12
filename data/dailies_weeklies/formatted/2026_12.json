@@ -111,6 +111,16 @@
                         "title": "Subsequence After One Replacement",
                         "titleSlug": "subsequence-after-one-replacement"
                     }
+                },
+                {
+                    "date": "2026-12-12",
+                    "userStatus": "NotStart",
+                    "link": "/problems/maximum-product-of-three-elements-after-one-replacement/",
+                    "question": {
+                        "questionFrontendId": "3732",
+                        "title": "Maximum Product of Three Elements After One Replacement",
+                        "titleSlug": "maximum-product-of-three-elements-after-one-replacement"
+                    }
                 }
             ],
             "weeklyChallenges": [
