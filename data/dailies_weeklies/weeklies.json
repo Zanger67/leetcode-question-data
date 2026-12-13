@@ -4134,5 +4134,16 @@
             "titleSlug": "construct-binary-tree-from-string",
             "isPaidOnly": true
         }
+    },
+    "2026-12-13": {
+        "date": "2026-12-13",
+        "userStatus": "NotStart",
+        "link": "/problems/closest-leaf-in-a-binary-tree/",
+        "question": {
+            "questionFrontendId": "742",
+            "title": "Closest Leaf in a Binary Tree",
+            "titleSlug": "closest-leaf-in-a-binary-tree",
+            "isPaidOnly": true
+        }
     }
 }

@@ -121,6 +121,16 @@
                         "title": "Maximum Product of Three Elements After One Replacement",
                         "titleSlug": "maximum-product-of-three-elements-after-one-replacement"
                     }
+                },
+                {
+                    "date": "2026-12-13",
+                    "userStatus": "NotStart",
+                    "link": "/problems/replace-all-digits-with-characters/",
+                    "question": {
+                        "questionFrontendId": "1844",
+                        "title": "Replace All Digits with Characters",
+                        "titleSlug": "replace-all-digits-with-characters"
+                    }
                 }
             ],
             "weeklyChallenges": [
@@ -143,6 +153,17 @@
                         "questionFrontendId": "536",
                         "title": "Construct Binary Tree from String",
                         "titleSlug": "construct-binary-tree-from-string",
+                        "isPaidOnly": true
+                    }
+                },
+                {
+                    "date": "2026-12-13",
+                    "userStatus": "NotStart",
+                    "link": "/problems/closest-leaf-in-a-binary-tree/",
+                    "question": {
+                        "questionFrontendId": "742",
+                        "title": "Closest Leaf in a Binary Tree",
+                        "titleSlug": "closest-leaf-in-a-binary-tree",
                         "isPaidOnly": true
                     }
                 }
