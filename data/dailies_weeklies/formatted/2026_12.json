@@ -141,6 +141,16 @@
                         "title": "Count Fertile Pyramids in a Land",
                         "titleSlug": "count-fertile-pyramids-in-a-land"
                     }
+                },
+                {
+                    "date": "2026-12-15",
+                    "userStatus": "NotStart",
+                    "link": "/problems/find-all-groups-of-farmland/",
+                    "question": {
+                        "questionFrontendId": "1992",
+                        "title": "Find All Groups of Farmland",
+                        "titleSlug": "find-all-groups-of-farmland"
+                    }
                 }
             ],
             "weeklyChallenges": [
