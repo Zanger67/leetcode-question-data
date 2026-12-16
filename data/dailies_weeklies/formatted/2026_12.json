@@ -151,6 +151,16 @@
                         "title": "Find All Groups of Farmland",
                         "titleSlug": "find-all-groups-of-farmland"
                     }
+                },
+                {
+                    "date": "2026-12-16",
+                    "userStatus": "NotStart",
+                    "link": "/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+                    "question": {
+                        "questionFrontendId": "3738",
+                        "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+                        "titleSlug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element"
+                    }
                 }
             ],
             "weeklyChallenges": [
