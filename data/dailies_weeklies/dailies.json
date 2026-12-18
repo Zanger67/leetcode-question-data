@@ -24358,5 +24358,15 @@
             "title": "Longest Arithmetic Sequence After Changing At Most One Element",
             "titleSlug": "longest-arithmetic-sequence-after-changing-at-most-one-element"
         }
+    },
+    "2026-12-18": {
+        "date": "2026-12-18",
+        "userStatus": "NotStart",
+        "link": "/problems/minimum-cost-to-divide-array-into-subarrays/",
+        "question": {
+            "questionFrontendId": "3500",
+            "title": "Minimum Cost to Divide Array Into Subarrays",
+            "titleSlug": "minimum-cost-to-divide-array-into-subarrays"
+        }
     }
 }
