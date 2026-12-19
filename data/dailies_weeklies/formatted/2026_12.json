@@ -181,6 +181,16 @@
                         "title": "Minimum Cost to Divide Array Into Subarrays",
                         "titleSlug": "minimum-cost-to-divide-array-into-subarrays"
                     }
+                },
+                {
+                    "date": "2026-12-19",
+                    "userStatus": "NotStart",
+                    "link": "/problems/check-if-string-is-a-prefix-of-array/",
+                    "question": {
+                        "questionFrontendId": "1961",
+                        "title": "Check If String Is a Prefix of Array",
+                        "titleSlug": "check-if-string-is-a-prefix-of-array"
+                    }
                 }
             ],
             "weeklyChallenges": [
