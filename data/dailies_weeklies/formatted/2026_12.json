@@ -191,6 +191,16 @@
                         "title": "Check If String Is a Prefix of Array",
                         "titleSlug": "check-if-string-is-a-prefix-of-array"
                     }
+                },
+                {
+                    "date": "2026-12-20",
+                    "userStatus": "NotStart",
+                    "link": "/problems/sum-of-subarray-ranges/",
+                    "question": {
+                        "questionFrontendId": "2104",
+                        "title": "Sum of Subarray Ranges",
+                        "titleSlug": "sum-of-subarray-ranges"
+                    }
                 }
             ],
             "weeklyChallenges": [
@@ -224,6 +234,17 @@
                         "questionFrontendId": "742",
                         "title": "Closest Leaf in a Binary Tree",
                         "titleSlug": "closest-leaf-in-a-binary-tree",
+                        "isPaidOnly": true
+                    }
+                },
+                {
+                    "date": "2026-12-20",
+                    "userStatus": "NotStart",
+                    "link": "/problems/split-bst/",
+                    "question": {
+                        "questionFrontendId": "776",
+                        "title": "Split BST",
+                        "titleSlug": "split-bst",
                         "isPaidOnly": true
                     }
                 }
