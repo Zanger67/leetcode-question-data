@@ -24388,5 +24388,15 @@
             "title": "Sum of Subarray Ranges",
             "titleSlug": "sum-of-subarray-ranges"
         }
+    },
+    "2026-12-21": {
+        "date": "2026-12-21",
+        "userStatus": "NotStart",
+        "link": "/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+        "question": {
+            "questionFrontendId": "2060",
+            "title": "Check if an Original String Exists Given Two Encoded Strings",
+            "titleSlug": "check-if-an-original-string-exists-given-two-encoded-strings"
+        }
     }
 }
