@@ -211,6 +211,16 @@
                         "title": "Check if an Original String Exists Given Two Encoded Strings",
                         "titleSlug": "check-if-an-original-string-exists-given-two-encoded-strings"
                     }
+                },
+                {
+                    "date": "2026-12-22",
+                    "userStatus": "NotStart",
+                    "link": "/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+                    "question": {
+                        "questionFrontendId": "3545",
+                        "title": "Minimum Deletions for At Most K Distinct Characters",
+                        "titleSlug": "minimum-deletions-for-at-most-k-distinct-characters"
+                    }
                 }
             ],
             "weeklyChallenges": [
