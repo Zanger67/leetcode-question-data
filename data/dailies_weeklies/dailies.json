@@ -24408,5 +24408,15 @@
             "title": "Minimum Deletions for At Most K Distinct Characters",
             "titleSlug": "minimum-deletions-for-at-most-k-distinct-characters"
         }
+    },
+    "2026-12-23": {
+        "date": "2026-12-23",
+        "userStatus": "NotStart",
+        "link": "/problems/total-appeal-of-a-string/",
+        "question": {
+            "questionFrontendId": "2262",
+            "title": "Total Appeal of A String",
+            "titleSlug": "total-appeal-of-a-string"
+        }
     }
 }
