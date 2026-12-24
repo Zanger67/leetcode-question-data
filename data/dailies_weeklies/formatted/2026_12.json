@@ -231,6 +231,16 @@
                         "title": "Total Appeal of A String",
                         "titleSlug": "total-appeal-of-a-string"
                     }
+                },
+                {
+                    "date": "2026-12-24",
+                    "userStatus": "NotStart",
+                    "link": "/problems/bulb-switcher/",
+                    "question": {
+                        "questionFrontendId": "319",
+                        "title": "Bulb Switcher",
+                        "titleSlug": "bulb-switcher"
+                    }
                 }
             ],
             "weeklyChallenges": [
