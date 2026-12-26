@@ -24438,5 +24438,15 @@
             "title": "Bulb Switcher II",
             "titleSlug": "bulb-switcher-ii"
         }
+    },
+    "2026-12-26": {
+        "date": "2026-12-26",
+        "userStatus": "NotStart",
+        "link": "/problems/toggle-light-bulbs/",
+        "question": {
+            "questionFrontendId": "3842",
+            "title": "Toggle Light Bulbs",
+            "titleSlug": "toggle-light-bulbs"
+        }
     }
 }
