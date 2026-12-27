@@ -24448,5 +24448,15 @@
             "title": "Toggle Light Bulbs",
             "titleSlug": "toggle-light-bulbs"
         }
+    },
+    "2026-12-27": {
+        "date": "2026-12-27",
+        "userStatus": "NotStart",
+        "link": "/problems/traffic-signal-color/",
+        "question": {
+            "questionFrontendId": "3894",
+            "title": "Traffic Signal Color",
+            "titleSlug": "traffic-signal-color"
+        }
     }
 }

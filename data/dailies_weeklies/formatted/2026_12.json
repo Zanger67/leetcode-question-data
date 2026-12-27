@@ -261,6 +261,16 @@
                         "title": "Toggle Light Bulbs",
                         "titleSlug": "toggle-light-bulbs"
                     }
+                },
+                {
+                    "date": "2026-12-27",
+                    "userStatus": "NotStart",
+                    "link": "/problems/traffic-signal-color/",
+                    "question": {
+                        "questionFrontendId": "3894",
+                        "title": "Traffic Signal Color",
+                        "titleSlug": "traffic-signal-color"
+                    }
                 }
             ],
             "weeklyChallenges": [
@@ -305,6 +315,17 @@
                         "questionFrontendId": "776",
                         "title": "Split BST",
                         "titleSlug": "split-bst",
+                        "isPaidOnly": true
+                    }
+                },
+                {
+                    "date": "2026-12-27",
+                    "userStatus": "NotStart",
+                    "link": "/problems/minimum-cost-to-buy-apples/",
+                    "question": {
+                        "questionFrontendId": "2473",
+                        "title": "Minimum Cost to Buy Apples",
+                        "titleSlug": "minimum-cost-to-buy-apples",
                         "isPaidOnly": true
                     }
                 }

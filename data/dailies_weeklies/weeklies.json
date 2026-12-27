@@ -4156,5 +4156,16 @@
             "titleSlug": "split-bst",
             "isPaidOnly": true
         }
+    },
+    "2026-12-27": {
+        "date": "2026-12-27",
+        "userStatus": "NotStart",
+        "link": "/problems/minimum-cost-to-buy-apples/",
+        "question": {
+            "questionFrontendId": "2473",
+            "title": "Minimum Cost to Buy Apples",
+            "titleSlug": "minimum-cost-to-buy-apples",
+            "isPaidOnly": true
+        }
     }
 }
