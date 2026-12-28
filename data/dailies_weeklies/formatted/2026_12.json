@@ -271,6 +271,16 @@
                         "title": "Traffic Signal Color",
                         "titleSlug": "traffic-signal-color"
                     }
+                },
+                {
+                    "date": "2026-12-28",
+                    "userStatus": "NotStart",
+                    "link": "/problems/minimum-lights-to-illuminate-a-road/",
+                    "question": {
+                        "questionFrontendId": "3964",
+                        "title": "Minimum Lights to Illuminate a Road",
+                        "titleSlug": "minimum-lights-to-illuminate-a-road"
+                    }
                 }
             ],
             "weeklyChallenges": [
