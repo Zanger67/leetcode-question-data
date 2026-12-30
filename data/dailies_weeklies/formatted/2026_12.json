@@ -291,6 +291,16 @@
                         "title": "Maximum Profit from Valid Topological Order in DAG",
                         "titleSlug": "maximum-profit-from-valid-topological-order-in-dag"
                     }
+                },
+                {
+                    "date": "2026-12-30",
+                    "userStatus": "NotStart",
+                    "link": "/problems/kth-distinct-string-in-an-array/",
+                    "question": {
+                        "questionFrontendId": "2053",
+                        "title": "Kth Distinct String in an Array",
+                        "titleSlug": "kth-distinct-string-in-an-array"
+                    }
                 }
             ],
             "weeklyChallenges": [
