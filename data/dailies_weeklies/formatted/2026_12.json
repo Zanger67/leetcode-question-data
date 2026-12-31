@@ -301,6 +301,16 @@
                         "title": "Kth Distinct String in an Array",
                         "titleSlug": "kth-distinct-string-in-an-array"
                     }
+                },
+                {
+                    "date": "2026-12-31",
+                    "userStatus": "NotStart",
+                    "link": "/problems/find-center-of-star-graph/",
+                    "question": {
+                        "questionFrontendId": "1791",
+                        "title": "Find Center of Star Graph",
+                        "titleSlug": "find-center-of-star-graph"
+                    }
                 }
             ],
             "weeklyChallenges": [
