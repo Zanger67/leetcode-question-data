@@ -4167,5 +4167,16 @@
             "titleSlug": "minimum-cost-to-buy-apples",
             "isPaidOnly": true
         }
+    },
+    "2027-01-01": {
+        "date": "2027-01-01",
+        "userStatus": "NotStart",
+        "link": "/problems/linked-list-frequency/",
+        "question": {
+            "questionFrontendId": "3063",
+            "title": "Linked List Frequency",
+            "titleSlug": "linked-list-frequency",
+            "isPaidOnly": true
+        }
     }
 }

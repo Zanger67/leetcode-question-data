@@ -24498,5 +24498,15 @@
             "title": "Find Center of Star Graph",
             "titleSlug": "find-center-of-star-graph"
         }
+    },
+    "2027-01-01": {
+        "date": "2027-01-01",
+        "userStatus": "NotStart",
+        "link": "/problems/first-bad-version/",
+        "question": {
+            "questionFrontendId": "278",
+            "title": "First Bad Version",
+            "titleSlug": "first-bad-version"
+        }
     }
 }
